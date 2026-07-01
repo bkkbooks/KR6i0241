@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0241/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0241/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說禪行三十七品經
+  identifiers:
+    krp: KR6i0241
+    cbeta: T15n0604
+    cbeta_old_id: T15n0604
+    authorityid: CA0000411
+    json_key: T0604
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0604.xml
+    old_id: T15n0604
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0241_000-T.yaml, hash: 'sha256:07d1d8102aef111de6eea9486dc8e751aec1ca552a6942b69ba2b04d3d3baf6e'}
+  - {seq: 1, filename: KR6i0241_001-T.yaml, hash: 'sha256:f5cb8670b3409d67f34709f1f0529767dc5a2c7b78fadc663364442547fa8acd'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0241_000-T.markers.yaml, hash: 'sha256:fe7910a473313656ba9b25364c70bbf9b31dea31790858e7953f2ea0f45cc9b7'}
+  - {seq: 1, role: markers, filename: assets/KR6i0241_001-T.markers.yaml, hash: 'sha256:eb4f41bccfbbb8ff0a41faf07fca2c0b421a3edddac0d90534b7c22c28eb07cc'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0241_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 933
+  label: 佛說禪行三十七品經
+  type: juan
+  level: 1
+hash: sha256:41823faa5432cf920b7eec791b836b21d09286509c774193e7310256deca5e6c

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0241/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說禪行三十七品經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0604.xml
+    old_id: T15n0604
+hash: sha256:07d1d8102aef111de6eea9486dc8e751aec1ca552a6942b69ba2b04d3d3baf6e
