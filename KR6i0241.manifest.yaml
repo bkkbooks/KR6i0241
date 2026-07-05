@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0241_000.yaml, hash: 'sha256:07d1d8102aef111de6eea9486dc8e751aec1ca552a6942b69ba2b04d3d3baf6e'}
-  - {seq: 1, filename: KR6i0241_001.yaml, hash: 'sha256:b5dc603f5751e30906ecbd77fa884d12c1838b29db2bf603cbf4a991398d5b9c'}
+  - {seq: 1, filename: KR6i0241_001.yaml, hash: 'sha256:f5cb8670b3409d67f34709f1f0529767dc5a2c7b78fadc663364442547fa8acd'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0241_001.markers.yaml, hash: 'sha256:37b7f64ca9fe14cbd0a25159d2c2428fb3a3965002284424f403d6d417879529'}
+  - {seq: 0, role: markers, filename: assets/KR6i0241_000.markers.yaml, hash: 'sha256:4fd356e0a010fec6b16c28c39ff40ddfbfd5521cb4575c253a473829461e84b9'}
+  - {seq: 1, role: markers, filename: assets/KR6i0241_001.markers.yaml, hash: 'sha256:377b3cb9b2b2c1dea03949351bb0677908e7d081b01c9f926ea1d1c02fcac380'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 佛說禪行三十七品經
   type: juan
   level: 1
-hash: sha256:f0fb2b91469c5be34d2479696a25722515348f46d169b6db07207bf53568eb12
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:aed14a306952dcb463103ee5aa87988e54929ae2cd27fee4512aee8bf04e9407
